@@ -76,7 +76,11 @@ benchmarks with two workers and concurrency 16.
 - Structured logging, metrics and distributed tracing
 - Automated integration testing and release validation
 
-Engineering complete. Public technical showcase under preparation.
+**[Explore the complete project — Source code, architecture and engineering documentation](https://github.com/Kanishka-Abeygunawardena/cloud-native-operations-platform-portfolio)**
+
+![Engineering validation summary](https://raw.githubusercontent.com/Kanishka-Abeygunawardena/cloud-native-operations-platform-portfolio/main/docs/assets/validation-summary.svg)
+
+![AWS cloud validation](https://raw.githubusercontent.com/Kanishka-Abeygunawardena/cloud-native-operations-platform-portfolio/main/docs/assets/sydney-acceptance.svg)
 
 Results are from controlled independent engineering demonstrations,
 not commercial production workloads.
